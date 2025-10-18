@@ -1,0 +1,10 @@
+package main
+
+templ home(count int) {
+	@button("Increase", "/api/counter/increase")
+	<p>Counter is <span id="count">{ count }</span></p>
+	@button("Decrease", "/api/counter/decrease")
+	<hr/>
+	@button("Reset", "/api/counter/reset")
+	<script src="https://cdn.jsdelivr.net/npm/htmx.org@2.0.7/dist/htmx.min.js"></script>
+}

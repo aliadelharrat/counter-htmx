@@ -1,0 +1,7 @@
+package main
+
+templ button(text string, url string) {
+	<button hx-get={ url } hx-target="#count">
+		{ text }
+	</button>
+}
